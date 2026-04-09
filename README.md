@@ -14,6 +14,7 @@ Previously: Early-stage CS at [Chargebee](https://chargebee.com/) · Enterprise 
 |---|---|
 | [eml-to-md](https://github.com/glnarayanan/eml-to-md) | Convert `.eml` email files to clean, readable Markdown. Useful for giving context to AI agents without giving it access to all your emails.
 | [Arivu](https://github.com/glnarayanan/arivu/) | Arivu - Your AI Second Brain |
+| [Pi Codex Footer](https://github.com/glnarayanan/pi-codex-footer) | A Pi extension that replaces the default footer with a 2-line Codex status footer: session/context/cost info live OpenAI Codex 5h + 7d quota usage and reset timers |
 
 > More on my [blog](https://gln.me) or browse the repos below ↓
 
