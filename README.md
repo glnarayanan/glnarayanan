@@ -37,3 +37,5 @@ Previously: Early-stage CS at [Chargebee](https://chargebee.com/) · Enterprise 
 [LinkedIn](https://linkedin.com/in/glnarayanan) · [Email](mailto:l_narayanan@gln.me)
 
 *Open to conversations about customer success, AI systems, or tea recommendations.*
+
+[![GitHub Commits Badge](https://ghcommits.com/api/badge/glnarayanan.svg)](https://ghcommits.com/u/glnarayanan)
